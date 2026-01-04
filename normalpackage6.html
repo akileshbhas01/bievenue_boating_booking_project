@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pondy Bienvenue Boating</title>
+    <link
+      rel="shortcut icon"
+      href="./assets/images/section 1 images/logo.svg"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>  
+</head>
+
+<body onload="getPrice('NORMAL_PACKAGE')">
+    <!-- ---------------------Nav--------------------------->
+
+    <nav class="navbar navbar-expand-lg bg-light shadow sticky-top">
+      <div class="container-fluid mx-5">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img
+            src="./assets/images/logonew.svg"
+            alt="Brand Logo"
+            width="40"
+            height="40"
+            class="me-2 logo-navbar"
+          />
+          <span class="nav-item navlogo-text">Pondy Bienvenue Boating</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <button class="close-btn d-lg-none" onclick="closeNavbar()">
+            &times;
+          </button>
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" href="./index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./aboutUs.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./#ride-card">Packages</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./#spacialpackagesec">Special Packages</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contactus.html">Contact Us</a>
+            </li>
+            <a href="./bookride6723.html">
+              <li class="nav-item">
+                <button class="booknow-btn">Book Now</button>
+              </li>
+            </a>
+          </ul>
+        </div>
+      </div>
+    </nav>
+        <!-----------------------End Nav--------------------------->
+        <div class="mobile-packageimg d-block d-lg-none">
+          <img id="" src="Assets/Images/Crad images/Ride6-min 1.jpg" loading="lazy" alt="Image">
+        </div>
+        <div id="Section " class="section-pack container">
+            <div id="Normal_Package">
+              <div id="PackageContent">
+                <div class="fadetitle mb-4">
+                  Mangrove Forest
+                </div>
+                  <div id="ridecardtitle">
+                      <h3>Sunrise Cruise
+                      </h3>
+                      <h5>Max 12 Seats</h5>
+                  </div>
+                  <h4>8:00 AM - 9:00 AM</h4>
+                  <h5 id="ridecardcontent">
+                      Enjoy a Relaxing River Ride in Pondicherry with Our Special Packages
+                  </h5>
+                  <div class="middleImg my-4">
+                    <img class="middleImg" src="./assets/images/normalbackage img.svg" alt="">
+                  </div>
+                  <div class="booklastContent mt-4">
+                    <div class="firstB0x">
+                      <img src="./assets/images/rudder.png" alt=" " style="width: 80px; opacity: 0.7;">
+                    </div>
+                    <div class="SecondBox">
+                      <img src="./assets/images/childlogo/healthicons_child-care.svg" alt="" width="40px" style="opacity: 0.7;">
+                      <div class="priceChild ms-3">
+                        <h6>Child</h6>
+                        <p>Rs 250</p>
+                      </div>
+
+                    </div>
+                    <div class="ThirdBox">
+                      <img src="./assets/images/childlogo/mdi_men.svg" alt="" width="40px" style="opacity: 0.7;">
+                      <div class="priceChild ms-3">
+                        <h6>Adult</h6>
+                        <p>Rs 500</p>
+                      </div>
+                    </div>
+                    <div class="lastBox">
+                      <h5 id="ridebookbtn" data-bs-toggle="modal"
+                      data-bs-target="#exampleModal">Check Availability ?</h5>
+                  <a href="bookride6723.html?package=NORMAL_PACKAGE" style="text-decoration: none;
+                  cursor: pointer;
+                  font-weight: bold;"><h5 id="ridebookbtn-BR">Book Ride</h5></a>
+
+                    </div>
+                    
+                  </div>
+              </div>
+                <img id="packageimg" src="Assets/Images/Crad images/Ride6-min 1.jpg" loading="lazy" alt="Image">
+            </div>
+        </div>
+        <div id="Section">  
+            <div class="chooseRide-Time mt-5">
+                <div class="container">
+                  <div class="heading text-center mx-5">
+                    <span><i class="bi bi-brightness-high"></i></span>
+                    <p class="chooseRide-heading">Choose Your Perfect Ride Time</p>
+                    <p class="sideText">
+                      With Multiple Time Slots Throughout The Day, You Can Select The
+                      Ideal Time To Set Sail. Whether You're An Early Rise Or Prefer To
+                      Catch The Sunset, We've Got You Covered
+                    </p>
+                  </div>
+                  <div class="chooseYourRide">
+                    <div class="container py-5">
+                      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-3">
+                        <div class="col">
+                          <div class="card">
+                            <img
+                              src="./assets/images/Crad images/Ride1-min 1.jpg"
+                              class="card-img-top"
+                              alt="Boating"
+                            />
+                            <div class="card-body">
+                              <h6 class="card-title">
+                                Mangrove Forest Early Morning Boating
+                              </h6>
+                              <p class="mb-1">
+                                Timing &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-7:00 AM - 8:00 AM
+                              </p>
+                              <p class="mb-1">For Adults -500 Per Person</p>
+                              <p class="mb-3">For Child &nbsp; - 250 Per Person</p>
+                              <a href="normalpackage1.html">
+                              <button class="btn btn-primary">Book Now</button></a>
+                              <i class="bi bi-heart heart-icon"></i>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col">
+                          <div class="card">
+                            <img
+                              src="./assets/images/Crad images/Ride2-min 1.jpg"
+                              class="card-img-top"
+                              alt="Boating"
+                            />
+                            <div class="card-body">
+                              <h6 class="card-title">
+                                Mangrove Forest Early Morning Boating
+                              </h6>
+                              <p class="mb-1">
+                                Timing &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-7:00 AM - 8:00 AM
+                              </p>
+                              <p class="mb-1">For Adults -500 Per Person</p>
+                              <p class="mb-3">For Child &nbsp; - 250 Per Person</p>
+                              <a href="normalpackage2.html">
+                                <button class="btn btn-primary">Book Now</button></a>
+                              <i class="bi bi-heart heart-icon"></i>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col">
+                          <div class="card">
+                            <img
+                              src="./assets/images/Crad images/Ride3-min 1.jpg"
+                              class="card-img-top"
+                              alt="Boating"
+                            />
+                            <div class="card-body">
+                              <h6 class="card-title">
+                                Mangrove Forest Early Morning Boating
+                              </h6>
+                              <p class="mb-1">
+                                Timing &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-7:00 AM - 8:00 AM
+                              </p>
+                              <p class="mb-1">For Adults -500 Per Person</p>
+                              <p class="mb-3">For Child &nbsp; - 250 Per Person</p>
+                              <a href="normalpackage3.html">
+                                <button class="btn btn-primary">Book Now</button></a>
+                              <i class="bi bi-heart heart-icon"></i>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col">
+                          <div class="card">
+                            <img
+                              src="./assets/images/Crad images/Ride4-min 1.jpg"
+                              class="card-img-top"
+                              alt="Boating"
+                            />
+                            <div class="card-body">
+                              <h6 class="card-title">
+                                Mangrove Forest Early Morning Boating
+                              </h6>
+                              <p class="mb-1">
+                                Timing &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-7:00 AM - 8:00 AM
+                              </p>
+                              <p class="mb-1">For Adults -500 Per Person</p>
+                              <p class="mb-3">For Child &nbsp; - 250 Per Person</p>
+                              <a href="normalpackage4.html">
+                                <button class="btn btn-primary">Book Now</button></a>
+                              <i class="bi bi-heart heart-icon"></i>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-3 my-3">
+                        <div class="col">
+                          <div class="card">
+                            <img
+                              src="./assets/images/Crad images/Ride5-min 1.jpg"
+                              class="card-img-top"
+                              alt="Boating"
+                            />
+                            <div class="card-body">
+                              <h6 class="card-title">
+                                Mangrove Forest Early Morning Boating
+                              </h6>
+                              <p class="mb-1">
+                                Timing &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-7:00 AM - 8:00 AM
+                              </p>
+                              <p class="mb-1">For Adults -500 Per Person</p>
+                              <p class="mb-3">For Child &nbsp; - 250 Per Person</p>
+                              <a href="normalpackage5.html" class="btn btn-primary">Book Now</a>
+                              <i class="bi bi-heart heart-icon"></i>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col">
+                          <div class="card">
+                            <img
+                              src="./assets/images/Crad images/Ride6-min 1.jpg"
+                              class="card-img-top"
+                              alt="Boating"
+                            />
+                            <div class="card-body">
+                              <h6 class="card-title">
+                                Mangrove Forest Early Morning Boating
+                              </h6>
+                              <p class="mb-1">
+                                Timing &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-7:00 AM - 8:00 AM
+                              </p>
+                              <p class="mb-1">For Adults -500 Per Person</p>
+                              <p class="mb-3">For Child &nbsp; - 250 Per Person</p>
+                              <a href="normalpackage6.html">
+                                <button class="btn btn-primary">Book Now</button></a>
+                              <i class="bi bi-heart heart-icon"></i>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col">
+                          <div class="card">
+                            <img
+                              src="./assets/images/Crad images/Ride7-min 1.jpg"
+                              class="card-img-top"
+                              alt="Boating"
+                            />
+                            <div class="card-body">
+                              <h6 class="card-title">
+                                Mangrove Forest Early Morning Boating
+                              </h6>
+                              <p class="mb-1">
+                                Timing &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-7:00 AM - 8:00 AM
+                              </p>
+                              <p class="mb-1">For Adults -500 Per Person</p>
+                              <p class="mb-3">For Child &nbsp; - 250 Per Person</p>
+                              <a href="normalpackage7.html">
+                                <button class="btn btn-primary">Book Now</button></a>
+                              <i class="bi bi-heart heart-icon"></i>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col">
+                          <div class="card">
+                            <img
+                              src="./assets/images/Crad images/Ride8-min 1.jpg"
+                              class="card-img-top"
+                              alt="Boating"
+                            />
+                            <div class="card-body">
+                              <h6 class="card-title">
+                                Mangrove Forest Early Morning Boating
+                              </h6>
+                              <p class="mb-1">
+                                Timing &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-7:00 AM - 8:00 AM
+                              </p>
+                              <p class="mb-1">For Adults -500 Per Person</p>
+                              <p class="mb-3">For Child &nbsp; - 250 Per Person</p>
+                              <a href="normalpackage8.html">
+                                <button class="btn btn-primary">Book Now</button></a>                    <i class="bi bi-heart heart-icon"></i>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+        </div>
+        <div class="footer">
+            <footer>
+              <div class="wave-container">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                  <path
+                    fill="#F1F5F5"
+                    fill-opacity="1"
+                    d="M0,128L48,117.3C96,107,192,85,288,106.7C384,128,480,192,576,186.7C672,181,768,107,864,112C960,117,1056,203,1152,224C1248,245,1344,203,1392,181.3L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
+                  ></path>
+                </svg>
+              </div>
+              <div class="footer-content">
+                <div class="footer-section about">
+                  <img
+                    src="./assets/images/logonew.svg"
+                    alt="Logo"
+                    class="logo mb-4"
+                  />
+                  <h6>Pondy Bienvenue Boating</h6>
+                  <p>
+                    Experience the thrill of the sea with our premium boating
+                    adventures in the heart of Pondicherry! Whether you're seeking a
+                    peaceful cruise, an exciting speedboat ride, or a romantic sunset
+                    experience, we have the perfect ride for you.
+                  </p>
+                </div>
+                <div class="footer-section pages">
+                  <h3>Pages</h3>
+                  <ul>
+                    <li><a href="./#spacialpackagesec">Special Package</a></li>
+                    <li><a href="./#ride-card">Package</a></li>
+                    <li><a href="./aboutUs.html">About Us</a></li>
+                    <li><a href="./contactus.html">Contact Us</a></li>
+                  </ul>
+                </div>
+                <div class="footer-section contact">
+                  <h3>Contact Info</h3>
+                  <p><strong>Office Number:</strong> +91 7094772897</p>
+                  <p>
+                    <strong>Partners Number:</strong> +91 9097725689, +91 7092854728
+                  </p>
+                </div>
+                <div class="footer-section social">
+                  <h3>Social Media</h3>
+                  <div class="social-icons">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+                    <a href="#"><i class="bi bi-twitter"></i></a>
+                  </div>
+                </div>
+              </div>
+            </footer>
+          </div>
+
+        <script  src="./script.js"></script>
+        <script src="../cdn.jsdelivr.net/npm/bootstrap%405.0.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+            crossorigin="anonymous"></script>
+</body>
+</html>
